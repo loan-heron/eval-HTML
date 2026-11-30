@@ -1,0 +1,149 @@
+.app-wrapper {
+    display: flex;
+    flex-direction: column;
+    background: linear-gradient(to bottom, #000, #313131);
+}
+
+.app-top {
+    display: flex;
+    flex: 1;
+    min-height: 0;
+    background: transparent;
+}
+
+.app-nav {
+    display: flex;
+    flex: 0 0 70px;
+    flex-direction: column;
+    align-items: stretch;
+    background: #313131;
+}
+
+.app-nav a {
+    display: flex;
+    flex: 1;
+    align-items: center;
+    justify-content: center;
+}
+
+.app-content {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    min-width: 0;
+    min-height: 0;
+    background: transparent;
+}
+
+.app-content .album {
+    display: flex;
+    flex: 0 0 62.5%;
+    align-items: center;
+    min-height: 0;
+    background: transparent;
+    padding: 28px;
+}
+
+.app-content .cover {
+    width: auto;
+    height: 100%;
+    max-width: 45%;
+    object-fit: contain;
+    margin-right: 28px;
+}
+
+.app-content .tracklist {
+    flex: 0 0 auto;
+    background: #222;
+}
+
+.app-content .track-item {
+    display: flex;
+    min-height: 52px;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.app-content .tracklist p {
+    padding: 10px 12px;
+}
+
+.app-bottom {
+    display: flex;
+    flex: 0 0 18vh;
+    align-items: center;
+    min-height: 0;
+    background: #313131;
+    padding: 28px;
+}
+
+.app-bottom .current {
+    display: flex;
+    flex: 1;
+    align-items: center;
+    min-width: 0;
+    background: transparent;
+}
+
+.app-bottom .current-cover {
+    width: 110px;
+    height: 110px;
+    flex: 0 0 110px;
+}
+
+.app-bottom .current-details {
+    margin-left: 26px;
+}
+
+.app-bottom .controls {
+    display: flex;
+    flex: 0 0 30%;
+    align-items: center;
+    justify-content: space-around;
+    height: 100%;
+    background: transparent;
+}
+
+@media (max-width: 700px) {
+    .app-nav {
+        flex-basis: 50px;
+    }
+
+    .app-content .album {
+        flex-basis: 55%;
+        padding: 16px;
+    }
+
+    .app-content .album-infos h1 {
+        font-size: 2em;
+    }
+
+    .app-content .cover {
+        width: min(35vw, 30vh);
+        height: auto;
+        margin-right: 16px;
+    }
+
+    .app-bottom {
+        flex-basis: 20vh;
+        padding: 16px;
+    }
+
+    .app-bottom .current-cover {
+        width: 72px;
+        height: 72px;
+        flex-basis: 72px;
+    }
+
+    .app-bottom .current-details {
+        margin-left: 12px;
+    }
+
+    .app-bottom .controls {
+        flex-basis: 38%;
+    }
+
+    .app-bottom .controls a {
+        padding: 8px 4px;
+    }
+}
